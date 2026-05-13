@@ -1,0 +1,10 @@
+numpy
+pandas
+librosa
+faiss-cpu
+tqdm
+scikit-learn
+kagglehub
+fastapi
+uvicorn
+python-multipart
